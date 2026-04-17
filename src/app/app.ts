@@ -1,11 +1,9 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { HelloWorldComponent } from './helloworld/helloworld';
-import { Minhapagina } from './minhapagina/minhapagina';
+import { Component } from '@angular/core';
+import { Calculadora } from './calculadora/calculadora';
 
 @Component({
   selector: 'app-root',
-  imports: [HelloWorldComponent, Minhapagina],
+  imports: [Calculadora],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

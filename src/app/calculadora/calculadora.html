@@ -1,0 +1,20 @@
+<div class="flex justify-center items-center w-full h-screen mt-10.5">
+  <div class="bg-white rounded-2 shadow-md shadow-gray-300 p-5 w-96 text-center">
+    <form #frm="ngForm" (ngSubmit)="calcular()">
+      <h2 class="text-2xl font-bold mb-5 text-gray-500">Calculadora</h2>
+      <label for="num1" class='block mx-4'>Número 1</label>
+      <input [(ngModel)]="numero1" type="number" name="numero1" id="num1" class="w-[70%] p-2.5 mb-4 border-2 border-gray-300">
+
+      <label for="num2" class='block mx-4 my-2'>Número 2</label>
+      <input [(ngModel)]="numero2" type="number" name="numero2" id="num2" class="w-[70%] p-2.5 mb-4 border-2 border-gray-300">
+
+      <br/>
+      <button type="submit" class='w-[75%] p-2.5 bg-blue-500 text-white rounded-2 cursor-pointer duration-300 rounded-md
+        hover:bg-blue-900'>Calcular</button>
+
+      <div class="mt-4">
+        <p>Resultado: <span id="result">{{ resultado }}</span></p>
+      </div>
+    </form>
+  </div>
+</div>
