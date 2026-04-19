@@ -12,9 +12,19 @@
       <button type="submit" class='w-[75%] p-2.5 bg-blue-500 text-white rounded-2 cursor-pointer duration-300 rounded-md
         hover:bg-blue-900'>Calcular</button>
 
-      <div class="mt-4">
-        <p>Resultado: <span id="result">{{ resultado }}</span></p>
+      <div class="mt-4" *ngIf="resultado">
+        <p>Seu resultado está abaixo:</p>
       </div>
+
+      @if(resultado) {
+        <div class="mt-4">
+          <p>Resultado: <span id="result">{{ resultado }}</span></p>
+        </div>
+      } @else {
+      <div class="mt-4">
+        <p>Seu resultado aparecera aqui</p>
+      </div>
+      }
     </form>
   </div>
 </div>
